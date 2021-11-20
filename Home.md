@@ -9,5 +9,20 @@ Welcome to the DeepC wiki!
 Check out some [examples](https://github.com/charlesangus/DeepC/wiki/Examples) of what is possible with DeepC.
 
 ## Nodes
-
+- [DeepCAdd](https://github.com/charlesangus/DeepC/wiki/DeepCAdd)
+- [DeepCAddChannels](https://github.com/charlesangus/DeepC/wiki/DeepCAddChannels)
+- [DeepCAdjustBBox](https://github.com/charlesangus/DeepC/wiki/DeepCAdjustBBox)
+- [DeepCClamp](https://github.com/charlesangus/DeepC/wiki/DeepCClamp)
+- [DeepCColorlookup](https://github.com/charlesangus/DeepC/wiki/DeepCColorlookup)
+- [DeepCCopyBBox](https://github.com/charlesangus/DeepC/wiki/DeepCCopyBBox)
+- [DeepCGamma](https://github.com/charlesangus/DeepC/wiki/DeepCGamma)
 - [DeepCGrade](https://github.com/charlesangus/DeepC/wiki/DeepCGrade)
+- [DeepCID](https://github.com/charlesangus/DeepC/wiki/DeepCID)
+- [DeepCInvert](https://github.com/charlesangus/DeepC/wiki/DeepCInvert)
+- [DeepCMultiply](https://github.com/charlesangus/DeepC/wiki/DeepCMultiply)
+- [DeepCPMatte](https://github.com/charlesangus/DeepC/wiki/DeepCPMatte)
+- [DeepCPNoise](https://github.com/charlesangus/DeepC/wiki/DeepCPNoise)
+- [DeepCRemoveChannels](https://github.com/charlesangus/DeepC/wiki/DeepCRemoveChannels)
+- [DeepCSaturation](https://github.com/charlesangus/DeepC/wiki/DeepCSaturation)
+- [DeepCShuffle](https://github.com/charlesangus/DeepC/wiki/DeepCShuffle)
+- [DeepCworld](https://github.com/charlesangus/DeepC/wiki/DeepCworld)
