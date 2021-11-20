@@ -4,8 +4,8 @@ Generates a 3D or 4D noise mask from Deep position data, for use in other DeepC 
 
 Includes:
 
-    4D simplex noise
-    3D cellular noise (many varieties)
-    3D value noise
-    3D perlin noise
-    3D cubic noise
+- 4D simplex noise
+- 3D cellular noise (many varieties)
+- 3D value noise
+- 3D perlin noise
+- 3D cubic noise
