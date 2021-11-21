@@ -18,6 +18,7 @@ Check out some [examples](https://github.com/charlesangus/DeepC/wiki/Examples) o
 - [DeepCAdjustBBox](https://github.com/charlesangus/DeepC/wiki/DeepCAdjustBBox)
 - [DeepCClamp](https://github.com/charlesangus/DeepC/wiki/DeepCClamp)
 - [DeepCColorlookup](https://github.com/charlesangus/DeepC/wiki/DeepCColorlookup)
+- [DeepCConstant](https://github.com/charlesangus/DeepC/wiki/DeepCConstant)
 - [DeepCCopyBBox](https://github.com/charlesangus/DeepC/wiki/DeepCCopyBBox)
 - [DeepCGamma](https://github.com/charlesangus/DeepC/wiki/DeepCGamma)
 - [DeepCGrade](https://github.com/charlesangus/DeepC/wiki/DeepCGrade)
