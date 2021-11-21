@@ -1,0 +1,3 @@
+[[images/DeepCRemoveChannels.png]]
+
+ver had extra channels in a Deep stream, cluttering things up? Wish you could get rid of them? Look no further...
