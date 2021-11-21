@@ -8,6 +8,10 @@ Welcome to the DeepC wiki!
 
 Check out some [examples](https://github.com/charlesangus/DeepC/wiki/Examples) of what is possible with DeepC.
 
+## Demos
+
+[Here](https://vimeo.com/648275496) is a brief demo of some of the newer nodes.
+
 ## Nodes
 - [DeepCAdd](https://github.com/charlesangus/DeepC/wiki/DeepCAdd)
 - [DeepCAddChannels](https://github.com/charlesangus/DeepC/wiki/DeepCAddChannels)
