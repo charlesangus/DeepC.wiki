@@ -29,6 +29,7 @@ Check out some [examples](https://github.com/charlesangus/DeepC/wiki/Examples) o
 - [DeepCMultiply](https://github.com/charlesangus/DeepC/wiki/DeepCMultiply)
 - [DeepCPMatte](https://github.com/charlesangus/DeepC/wiki/DeepCPMatte)
 - [DeepCPNoise](https://github.com/charlesangus/DeepC/wiki/DeepCPNoise)
+- [DeepCPosterize](https://github.com/charlesangus/DeepC/wiki/DeepCPosterize)
 - [DeepCRemoveChannels](https://github.com/charlesangus/DeepC/wiki/DeepCRemoveChannels)
 - [DeepCSaturation](https://github.com/charlesangus/DeepC/wiki/DeepCSaturation)
 - [DeepCShuffle](https://github.com/charlesangus/DeepC/wiki/DeepCShuffle)
