@@ -23,6 +23,7 @@ Check out some [examples](https://github.com/charlesangus/DeepC/wiki/Examples) o
 - [DeepCGamma](https://github.com/charlesangus/DeepC/wiki/DeepCGamma)
 - [DeepCGrade](https://github.com/charlesangus/DeepC/wiki/DeepCGrade)
 - [DeepCID](https://github.com/charlesangus/DeepC/wiki/DeepCID)
+- [DeepCHueShift](https://github.com/charlesangus/DeepC/wiki/DeepCHueShift)
 - [DeepCInvert](https://github.com/charlesangus/DeepC/wiki/DeepCInvert)
 - [DeepCMatrix](https://github.com/charlesangus/DeepC/wiki/DeepCMatrix)
 - [DeepCMultiply](https://github.com/charlesangus/DeepC/wiki/DeepCMultiply)
