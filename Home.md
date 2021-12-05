@@ -24,6 +24,7 @@ Check out some [examples](https://github.com/charlesangus/DeepC/wiki/Examples) o
 - [DeepCGrade](https://github.com/charlesangus/DeepC/wiki/DeepCGrade)
 - [DeepCID](https://github.com/charlesangus/DeepC/wiki/DeepCID)
 - [DeepCInvert](https://github.com/charlesangus/DeepC/wiki/DeepCInvert)
+- [DeepCMatrix](https://github.com/charlesangus/DeepC/wiki/DeepCMatrix)
 - [DeepCMultiply](https://github.com/charlesangus/DeepC/wiki/DeepCMultiply)
 - [DeepCPMatte](https://github.com/charlesangus/DeepC/wiki/DeepCPMatte)
 - [DeepCPNoise](https://github.com/charlesangus/DeepC/wiki/DeepCPNoise)
