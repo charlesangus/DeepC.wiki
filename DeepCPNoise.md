@@ -9,3 +9,12 @@ Includes:
 - 3D value noise
 - 3D perlin noise
 - 3D cubic noise
+
+----
+Demo on youtube:
+
+<a href="https://youtu.be/0MBihjnxy3U" title="Youtube Demo">
+  <p align="center">
+    <img width="75%" src="https://img.youtube.com/vi/0MBihjnxy3U/maxresdefault.jpg" alt="Youtube Demo"/>
+  </p>
+</a>
